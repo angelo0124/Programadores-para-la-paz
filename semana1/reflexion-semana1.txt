@@ -1,0 +1,2 @@
+Pregunta: 4
+Respuesta: El uso responsable de la información en internet, la participación ciudadana y herramientas como Git se relacionan porque todos implican colaboración, organización y ética. Ser responsable con la información genera confianza y fortalece la participación en la sociedad. A su vez, Git ayuda a trabajar en equipo de forma ordenada y transparente. En conjunto, promueven respeto, cooperación y mejor toma de decisiones tanto en lo digital como en lo social.

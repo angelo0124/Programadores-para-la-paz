@@ -1,0 +1,9 @@
+Pregunta 5:
+Respuesta:
+1: Buscar la informacion
+2: Revisar bien la fuente
+3: Confirmar la noticia
+4: Comparar con otras fuentes confiables
+5: Verificar la fecha y el contexto
+6: Compartir solo si es verdadera y util
+7: Evitar dufundir informacion dudosa
